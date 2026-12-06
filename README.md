@@ -2,12 +2,12 @@
 
 This package is a thin wrapper around [libversion](https://github.com/repology/libversion)'s C API.
 Bindings are generated from the upstream C header at build time using the official [translate-c package](https://codeberg.org/ziglang/translate-c).
-Release versions use `<libversion version>+zig.<Zig version>`, identifying both the [upstream libversion release](https://github.com/repology/libversion/releases) and the supported Zig compiler. The current release is `3.0.4+zig.0.17.0`.
+Release versions use `<libversion version>+zig.<Zig version>`, identifying both the [upstream libversion release](https://github.com/repology/libversion/releases) and the supported Zig compiler. The current release is `3.0.5+zig.0.17.0`.
 
 # Installation
 
 ```sh
-zig fetch --save 'git+https://github.com/godsarmy/libversion-zig#3.0.4+zig.0.17.0'
+zig fetch --save 'git+https://github.com/godsarmy/libversion-zig#3.0.5+zig.0.17.0'
 ```
 Now in your build.zig you can access the module like this:
 
@@ -61,7 +61,7 @@ The plan is to support releases once Zig 1.0 is released, but this can still cha
 
 # Development & Build
 
- - Install [Zig 0.17.0](https://ziglang.org/download/0.17.0/) and CMake 3.22.1 or newer. CMake generates the upstream C headers; Zig compiles the C sources.
+ - Install [Zig 0.17.0](https://ziglang.org/download/0.17.0/) and CMake 3.28.3 or newer. CMake generates the upstream C headers; Zig compiles the C sources.
  - Clone project by git.
  - In project workspace, run build/test by `zig` command.
     ```sh
